@@ -1,0 +1,10 @@
+PRODUCTO FINAL: LA SALUD EN LA ERA DIGITAL
+
+1. Extrae este ZIP en tu dispositivo.
+2. Abre index.html con Chrome o Edge para probarlo.
+3. El escudo del colegio está integrado en el archivo.
+4. El juego funciona directamente en la página, sin instalar nada.
+5. Los videos se reproducen desde YouTube y requieren conexión a internet.
+6. Si un reproductor no carga, utiliza el enlace "Ver en YouTube" de cada video.
+
+Para publicar en Google Sites, recrea las secciones dentro del editor de Google Sites e inserta los videos con Insertar > YouTube. El juego HTML necesita alojarse en un servicio web compatible para quedar incrustado como juego dentro de Google Sites.
